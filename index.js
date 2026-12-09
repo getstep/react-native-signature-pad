@@ -17,6 +17,7 @@ const SignaturePad = (props, ref) => {
     subtitle = '&nbsp;',
     loader = noopFunction,
     off = false,
+    androidLayerType,
   } = props;
 
   const [size, setSize] = useState(null);
@@ -140,6 +141,7 @@ const SignaturePad = (props, ref) => {
             renderLoading={loader}
             source={source}
             javaScriptEnabled={true}
+            androidLayerType={androidLayerType}
             style={padStyle}
           />
         </View>

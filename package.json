@@ -1,7 +1,7 @@
 {
   "name": "@getstep/react-native-signature-pad",
   "repository": "git://github.com/getstep/react-native-signature-pad.git",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "React Native wrapper around szimek's Canvas based Signature Pad",
   "main": "index.js",
   "types": "index.d.ts",

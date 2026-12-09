@@ -32,6 +32,7 @@ declare module '@getstep/react-native-signature-pad' {
         subtitle?: string
         data?: any
         dataURL?: string
+        androidLayerType?: 'none' | 'software' | 'hardware'
     }
 
     export interface Curve {
